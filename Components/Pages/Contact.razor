@@ -1,0 +1,49 @@
+@page "/contact"
+
+<PageTitle>Contact Us</PageTitle>
+
+<section class="contact-form mx-auto my-8">
+    <h1 class="fs-4xl font-header mb-2">Contact Us</h1>
+    <p class="fg-secondary mb-6">Have a question about visiting The Bahamas? Send us a message.</p>
+
+    @if (submitted)
+    {
+        <p class="fs-lg" role="status">Thanks, @message.Name! We'll get back to you soon.</p>
+    }
+    else
+    {
+        <EditForm Model="message" FormName="contact" OnValidSubmit="HandleSubmit">
+            <DataAnnotationsValidator />
+
+            <div class="mb-4">
+                <label for="name" class="form-label">Name</label>
+                <InputText id="name" class="form-control" @bind-Value="message.Name" />
+                <ValidationMessage For="() => message.Name" class="text-danger" />
+            </div>
+
+            <div class="mb-4">
+                <label for="email" class="form-label">Email</label>
+                <InputText id="email" type="email" class="form-control" @bind-Value="message.Email" />
+                <ValidationMessage For="() => message.Email" class="text-danger" />
+            </div>
+
+            <div class="mb-4">
+                <label for="message" class="form-label">Message</label>
+                <InputTextArea id="message" rows="5" class="form-control" @bind-Value="message.Message" />
+                <ValidationMessage For="() => message.Message" class="text-danger" />
+            </div>
+
+            <button type="submit" class="btn theme-warning btn-solid btn-styled fg-white">Send Message</button>
+        </EditForm>
+    }
+</section>
+
+@code {
+    [SupplyParameterFromForm]
+    private ContactMessage message { get; set; } = new();
+
+    private bool submitted;
+
+    // No backend yet: just confirm the message was received
+    private void HandleSubmit() => submitted = true;
+}

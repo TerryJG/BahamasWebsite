@@ -1,0 +1,20 @@
+.contact-form {
+    max-width: 36rem;
+}
+
+/* Light input fields with dark text so typing is easy to read.
+   ::deep is needed because the inputs are rendered by InputText / InputTextArea. */
+.contact-form ::deep .form-control {
+    background-color: white;
+    color: black;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+.contact-form ::deep .form-control:focus {
+    border-color: #f0a500;
+    box-shadow: 0 0 0 0.2rem rgba(240, 165, 0, 0.25);
+}
+
+.contact-form ::deep .form-control::placeholder {
+    color: #6c757d;
+}
