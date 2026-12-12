@@ -8,5 +8,5 @@ public class Island
   public String Region { get; set; } = "";
   public String Capital { get; set; } = "";
   public String[] Attractions { get; set; } = [];
-  public String[] Text { get; set; } = [];
+  public String Text { get; set; } = "";
 }

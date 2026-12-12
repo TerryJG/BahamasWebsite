@@ -31,12 +31,76 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDb3VudGVyLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/Culture.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDdWx0dXJlLnJhem9y
-build_metadata.AdditionalFiles.CssScope = 
-
 [C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/Error.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/Abaco.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xBYmFjby5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/Acklins.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xBY2tsaW5zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/Andros.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xBbmRyb3MucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/BerryIslands.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xCZXJyeUlzbGFuZHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/Bimini.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xCaW1pbmkucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/CatIsland.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xDYXRJc2xhbmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/CrookedIsland.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xDcm9va2VkSXNsYW5kLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/Eleuthera.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xFbGV1dGhlcmEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/Exuma.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xFeHVtYS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/GrandBahama.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xHcmFuZEJhaGFtYS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/Inagua.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xJbmFndWEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/LongIsland.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xMb25nSXNsYW5kLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/Mayaguana.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xNYXlhZ3VhbmEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/NewProvidence.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xOZXdQcm92aWRlbmNlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/RaggedIsland.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xSYWdnZWRJc2xhbmQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/RumCay.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xSdW1DYXkucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/IslandPages/SanSalvador.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJc2xhbmRQYWdlc1xTYW5TYWx2YWRvci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/NotFound.razor]
@@ -66,6 +130,14 @@ build_metadata.AdditionalFiles.CssScope = b-1n29xtnkqg
 [C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Layout/ReconnectModal.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUmVjb25uZWN0TW9kYWwucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-dth6kf5jn4
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/Contact.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDb250YWN0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-h0rbfpr7tz
+
+[C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/Culture.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDdWx0dXJlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-83in1xigy2
 
 [C:/Users/Terrance/Documents/.Assignments/.NET CSharp/BahamasWebsite/Components/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y

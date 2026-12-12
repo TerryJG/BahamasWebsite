@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BahamasWebsite")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0d27939c9d570f65b01560515c1e7b0efef586be")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fae094796f766799a52eddef49daf69b567953c8")]
 [assembly: System.Reflection.AssemblyProductAttribute("BahamasWebsite")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BahamasWebsite")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

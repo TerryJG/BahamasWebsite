@@ -2,7 +2,6 @@
 
 <PageTitle>Our Islands</PageTitle>
 
-
 <section id="islands-header" class="d-flex flex-column justify-content-center align-items-center text-center rounded-4 fg-white px-6 py-12 my-8">
     <h1 class="fs-5xl font-header">The Islands of the Bahamas</h1>
 </section>
@@ -16,167 +15,279 @@
 
         <div>
             <h2 class="fs-3xl font-header mb-2">@island.Name</h2>
-            @if (!string.IsNullOrEmpty(island.Capital))
-            {
-                <p class="fs-md fw-bold mb-2">
-                    <i class="fa-solid fa-map-location-dot fg-warning me-2"></i>Capital: @island.Capital
-                </p>
-            }
-            <p class="fs-lg fg-secondary mb-6">@island.Description</p>
-
-            <ul class="attractions-grid list-unstyled mb-0">
-                <p class="fs-md fw-bold mb-2">
-                </p>
-            </ul>
-            <ul class="attractions-grid list-unstyled mb-0">
-              <p>Attractions</p>
-                @foreach (var attraction in island.Attractions)
-                {
-                    <li>
-                        <i class="fa-solid fa-street-view fg-warning me-2"></i>@attraction
-                    </li>
-                }
-            </ul>
+            <p class="fs-md fw-bold mb-6">
+                <i class="fa-solid fa-map-location-dot fg-warning me-2"></i>Capital: @island.Capital
+            </p>
+            <a href="@($"islands/{island.Name.ToLower().Replace(' ', '-')}")"
+               class="btn theme-warning btn-solid btn-styled fg-white">
+                View Island
+            </a>
         </div>
     </article>
 }
 
 @code {
+  // Island details (sourced from bahamas.com). Each island also has its own
+  // hardcoded page in Components/Pages/IslandPages.
   public static class IslandData
   {
     public static List<Island> All { get; } =
   [
-      new Island
+    new Island
     {
       Name = "New Providence",
       Capital = "Nassau",
-      Description = "New Providence is home of Nassau, the capital city of The Bahamas. The heart of Bahamian culture, food, and attractions live here on New Providence, with unlimited opportunities to enjoy your stay.",
+      Description = "New Providence is home to Nassau, the capital city of The Bahamas, and is connected by bridge to Paradise Island. Considered the heart of Bahamian culture, the island offers a mix of beaches, colonial history, nightlife, and resorts, with plenty of opportunities to enjoy your stay.",
       Image = "https://dynamic-media.tacdn.com/media/photo-o/30/4a/da/74/caption.jpg?w=2400&h=-1&s=1",
-      Attractions = new string[]
-      {
+      Attractions =
+      [
         "Atlantis Paradise Island",
         "Queen's Staircase",
         "Fort Fincastle",
+        "Christ Church Cathedral",
+        "The Retreat Gardens",
+        "Pompey Museum",
         "The National Art Gallery of The Bahamas",
-        "Junkanoo Beach"
-      }
+        "Arawak Cay Fish Fry",
+      ]
     },
     new Island
     {
       Name = "Abaco",
       Capital = "Marsh Harbour",
-      Description = "A chain of islands and cays in the northern Bahamas, popular for boating and sailing",
+      Description = "The Abacos are a chain of islands and cays in the northern Bahamas, well known for boating, fishing, and sailing. Furthermore, visitors can explore colourful colonial towns like Hope Town and New Plymouth, along with quiet beaches and golf courses.",
       Image = "https://res.cloudinary.com/enchanting/q_70,f_auto,w_1024,h_576,c_fit/sunsail-web/2023/10/Sunsail-Abacos-BB-Paul-C_MOD.jpg",
-      Attractions = new string[] {
-        ""
-        
-      }
+      Attractions =
+      [
+        "Elbow Reef Lighthouse",
+        "Hope Town",
+        "Man-O-War Cay",
+        "Tahiti Beach",
+        "New Plymouth, Green Turtle Cay",
+        "Great Guana Cay",
+      ]
     },
     new Island
     {
       Name = "Eleuthera",
       Capital = "Governor's Harbour",
-      Description = "A long, narrow island about 110 miles long, next to Harbour Island and its famous pink sand beaches",
+      Description = "Eleuthera is a long, narrow island, stretching about 110 miles, that remains mostly undeveloped. Just a short ferry ride away is Harbour Island, which is known for its New England-style cottages and famous pink sand beach.",
       Image = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV65bhOPlGew2dI60MnSaqzmVGJxHVOHD6-hYoUHMs2A&s=10",
+      Attractions =
+      [
+        "Pink Sands Beach, Harbour Island",
+        "Dunmore Town",
+        "Glass Window Bridge",
+        "Queen's Bath",
+        "Ocean Hole, Rock Sound",
+        "Surfer's Beach",
+      ]
     },
     new Island
     {
       Name = "Grand Bahama",
       Capital = "West End",
-      Description = "Home of Freeport, the second-largest city in The Bahamas, and Lucayan National Park",
+      Description = "Grand Bahama is home to Freeport, the second-largest city in The Bahamas and a popular resort destination. Beyond the city, the island also offers historical sites, nature trails, and quiet national parks to explore.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/LucayanNationalPark.JPG/1280px-LucayanNationalPark.JPG",
+      Attractions =
+      [
+        "Lucayan National Park",
+        "Gold Rock Beach",
+        "Port Lucaya Marketplace",
+        "Peterson Cay National Park",
+        "Garden of the Groves",
+        "Rand Nature Centre",
+      ]
     },
     new Island
     {
       Name = "Exuma",
       Capital = "George Town",
-      Description = "A chain of about 365 cays and islands, home to the famous swimming pigs of Big Major Cay",
+      Description = "The Exumas are a chain of about 365 cays and islands, surrounded by clear, sapphire waters, secluded beaches, and private resorts. Notably, the islands are best known for the swimming pigs of Big Major Cay.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Exuma_tourism.jpg/1280px-Exuma_tourism.jpg",
+      Attractions =
+      [
+        "Pig Beach, Big Major Cay",
+        "Thunderball Grotto",
+        "Exuma Cays Land and Sea Park",
+        "Compass Cay",
+        "Tropic of Cancer Beach",
+        "Chat 'N' Chill, Stocking Island",
+      ]
     },
     new Island
     {
       Name = "Andros",
       Capital = "Andros Town",
-      Description = "The largest island in The Bahamas, known as the bonefishing capital of the world",
+      Description = "Andros is the largest island in The Bahamas, yet it remains mostly undeveloped. Due to its blue holes, diving, and fly fishing, Andros is often called the bonefishing capital of the world.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Andros_island2978.jpg/1280px-Andros_island2978.jpg",
+      Attractions =
+      [
+        "Blue Holes National Park",
+        "Captain Bill's Blue Hole",
+        "West Side National Park",
+        "Androsia Batik Factory, Fresh Creek",
+        "Andros Barrier Reef",
+      ]
     },
     new Island
     {
       Name = "Berry Islands",
       Capital = "Bullocks Harbour",
-      Description = "A chain of about 30 islands and over 100 small cays, known for deep-sea fishing",
+      Description = "The Berry Islands are a chain of nearly 30 cays with only about 12 square miles of land, bordered by the deep Tongue of the Ocean. Because of this, the islands are known for big-game fishing and their calm, quiet beaches.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/2/2c/Great_Harbor_Cay_horseshoe.jpg",
+      Attractions =
+      [
+        "Hoffman's Cay Blue Hole",
+        "Chub Cay",
+        "Chub Cay Wall",
+        "Sugar Beach",
+        "Flo's Conch Bar, Little Harbour Cay",
+      ]
     },
     new Island
     {
       Name = "Bimini",
       Capital = "Alice Town",
-      Description = "About 50 miles off Florida, making it the closest Bahamian island to the United States",
+      Description = "Bimini is made up of North and South Bimini, which sit about 50 miles off Florida, making it the closest Bahamian island to the United States. Additionally, Bimini is known for fishing, shark dives, and being a favourite stop of Ernest Hemingway.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Bimini_island.jpg/1280px-Bimini_island.jpg",
+      Attractions =
+      [
+        "Bimini Road",
+        "Dolphin House, Alice Town",
+        "SS Sapona Shipwreck",
+        "Healing Hole",
+        "Fountain of Youth",
+        "Radio Beach",
+      ]
     },
     new Island
     {
       Name = "Cat Island",
       Capital = "Arthur's Town",
-      Description = "Home of Mount Alvernia, the highest point in The Bahamas at 206 feet (63 m)",
+      Description = "Cat Island is a quiet island that is home to Mount Alvernia, the highest point in The Bahamas at 206 feet (63 m). Visitors can enjoy hiking trails, diving, kiteboarding, and an eight-mile pink sand beach.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Cat_Island%2C_Bahamas.JPG/1280px-Cat_Island%2C_Bahamas.JPG",
+      Attractions =
+      [
+        "The Hermitage, Mount Alvernia",
+        "Old Bight Beach",
+        "Port Howe",
+        "Arthur's Town",
+        "Sir Sidney Poitier's boyhood home",
+      ]
     },
     new Island
     {
       Name = "Long Island",
       Capital = "Clarence Town",
-      Description = "Home of Dean's Blue Hole, one of the deepest blue holes in the world",
+      Description = "Long Island is known for its beaches, cliffs, coral reefs, and fishing flats, making it popular for diving and boating. Most notably, it is home to Dean's Blue Hole, one of the deepest blue holes in the world.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Dean_Blue_Hole_Long_Island_Bahamas_20110210.JPG/1280px-Dean_Blue_Hole_Long_Island_Bahamas_20110210.JPG",
+      Attractions =
+      [
+        "Dean's Blue Hole",
+        "Hamilton's Cave",
+        "Columbus Point",
+        "Cape Santa Maria Beach",
+        "The Twin Churches, Clarence Town",
+      ]
     },
     new Island
     {
       Name = "San Salvador",
       Capital = "Cockburn Town",
-      Description = "Widely believed to be where Christopher Columbus first landed in the Americas in 1492",
+      Description = "San Salvador is widely believed to be where Christopher Columbus first landed in the Americas in 1492. Although it is one of the smallest inhabited islands in The Bahamas, it has inland lakes, historic monuments, secluded beaches, and around 50 dive sites.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/4/41/SanSalvador_from_lighthouse1.JPG",
+      Attractions =
+      [
+        "Columbus landing cross, Long Bay",
+        "Watling's Blue Hole",
+        "Great Lake National Park",
+        "Gerace Research Centre",
+        "Grotto Beach",
+      ]
     },
     new Island
     {
       Name = "Inagua",
       Capital = "Matthew Town",
-      Description = "Home of Inagua National Park, the world's largest breeding colony of West Indian flamingos",
+      Description = "Inagua is the southernmost island of The Bahamas and is largely uninhabited. However, it is home to Inagua National Park, which has the world's largest breeding colony of West Indian flamingos, with more than 80,000 birds.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/NorthShoreGreatInagua.jpg/1280px-NorthShoreGreatInagua.jpg",
+      Attractions =
+      [
+        "Inagua National Park",
+        "Lake Windsor (Lake Rosa)",
+        "Great Inagua Lighthouse",
+        "Union Creek Reserve",
+        "Little Inagua National Park",
+      ]
     },
     new Island
     {
       Name = "Mayaguana",
       Capital = "Abraham's Bay",
-      Description = "The easternmost and one of the least developed islands of The Bahamas",
+      Description = "Mayaguana is the easternmost island of The Bahamas and one of the most isolated and least developed. Due to this, its quiet beaches and fishing spots see very few visitors.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Mayaguana_IMGP0335.jpg/1280px-Mayaguana_IMGP0335.jpg",
+      Attractions =
+      [
+        "Abraham's Bay",
+        "Booby Cay",
+        "Horse Pond Beach",
+        "Pirate's Well",
+      ]
     },
     new Island
     {
       Name = "Acklins",
       Capital = "Spring Point",
-      Description = "On the shores of the shallow Bight of Acklins, famous for bonefishing",
+      Description = "Acklins lies along the shallow Bight of Acklins, which it shares with Crooked Island and Long Cay. The area is mainly known for bonefishing, boating, and diving.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Acklins.JPG/1280px-Acklins.JPG",
+      Attractions =
+      [
+        "The Bight of Acklins",
+        "Pompey Bay Beach",
+      ]
     },
     new Island
     {
       Name = "Crooked Island",
       Capital = "Colonel Hill",
-      Description = "Home of the Bird Rock Lighthouse, which guards the Crooked Island Passage",
+      Description = "Crooked Island is home to the Bird Rock Lighthouse, which guards the Crooked Island Passage. Together with Acklins and Long Cay, it surrounds the Bight of Acklins, a popular spot for bonefishing.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/American_Flamingo_%28Phoenicopterus_ruber%29%2C_Long_Cay%2C_Crooked_Island%2C_Bahamas_2.jpg/1280px-American_Flamingo_%28Phoenicopterus_ruber%29%2C_Long_Cay%2C_Crooked_Island%2C_Bahamas_2.jpg",
+      Attractions =
+      [
+        "Bird Rock Lighthouse",
+        "Turtle Sound",
+        "Long Cay",
+      ]
     },
     new Island
     {
       Name = "Rum Cay",
       Capital = "Port Nelson",
-      Description = "A quiet island with a single settlement, which Columbus named Santa María de la Concepción",
+      Description = "Rum Cay is a quiet island that Christopher Columbus named Santa María de la Concepción, with Port Nelson as its only settlement. The island is known for its historic ruins, coral reefs, white sand beaches, fishing, and diving.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rum_Cay%2C_The_Bahamas.jpg/1280px-Rum_Cay%2C_The_Bahamas.jpg",
+      Attractions =
+      [
+        "Port Nelson",
+        "Hartford Cave",
+        "HMS Conqueror wreck, Sumner Point Reef",
+        "Conception Island National Park",
+      ]
     },
     new Island
     {
       Name = "Ragged Island",
       Capital = "Duncan Town",
-      Description = "A remote island at the southern end of the Jumentos Cays, once known for its salt industry",
+      Description = "Ragged Island is a quiet, hilly island at the southern end of the Jumentos Cays, which was once known for its salt industry. Duncan Town is its only settlement, and the surrounding flats are well known for bonefishing.",
       Image = "https://upload.wikimedia.org/wikipedia/commons/d/d0/RaggedIslands.jpg",
+      Attractions =
+      [
+        "Duncan Town",
+        "Hog Cay",
+        "Pigeon Cay",
+        "The Jumentos Cays",
+      ]
     },
   ];
-}
+  }
 }

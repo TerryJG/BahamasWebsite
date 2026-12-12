@@ -90,7 +90,6 @@ C:\Users\Terrance\AppData\Local\Temp\claude\C--Users-Terrance-Documents--Assignm
 C:\Users\Terrance\AppData\Local\Temp\claude\C--Users-Terrance-Documents--Assignments--NET-CSharp-BahamasWebsite\dca67a20-ed5b-4634-bdf0-af7e9729478b\scratchpad\buildcheck\BahamasWebsite.dll
 C:\Users\Terrance\AppData\Local\Temp\claude\C--Users-Terrance-Documents--Assignments--NET-CSharp-BahamasWebsite\dca67a20-ed5b-4634-bdf0-af7e9729478b\scratchpad\buildcheck\BahamasWebsite.pdb
 C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\scopedcss\Components\Pages\Home.razor.rz.scp.css
-C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\compressed\uvwtj44na9-{0}-ol6k50c2re-ol6k50c2re.gz
 C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\scopedcss\Components\Pages\Islands.razor.rz.scp.css
 C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\4fd0e7f6-ae8b-460d-a9df-de2b5eea6731\scratchpad\buildcheck\appsettings.Development.json
 C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\4fd0e7f6-ae8b-460d-a9df-de2b5eea6731\scratchpad\buildcheck\appsettings.json
@@ -110,6 +109,18 @@ C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\aa492686-39a3-4b64-
 C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\aa492686-39a3-4b64-b801-d55427c70005\scratchpad\buildcheck\BahamasWebsite.runtimeconfig.json
 C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\aa492686-39a3-4b64-b801-d55427c70005\scratchpad\buildcheck\BahamasWebsite.dll
 C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\aa492686-39a3-4b64-b801-d55427c70005\scratchpad\buildcheck\BahamasWebsite.pdb
-C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\compressed\r1smxv8mca-{0}-32pa0p650x-32pa0p650x.gz
-C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\compressed\0mrpeuq7m6-{0}-32pa0p650x-32pa0p650x.gz
 C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\BahamasWebsite.sourcelink.json
+C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\scopedcss\Components\Pages\Contact.razor.rz.scp.css
+C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\scopedcss\Components\Pages\Culture.razor.rz.scp.css
+C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\50ff1915-b387-4b15-a456-85ebb2ea1304\scratchpad\buildcheck\appsettings.Development.json
+C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\50ff1915-b387-4b15-a456-85ebb2ea1304\scratchpad\buildcheck\appsettings.json
+C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\50ff1915-b387-4b15-a456-85ebb2ea1304\scratchpad\buildcheck\BahamasWebsite.staticwebassets.runtime.json
+C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\50ff1915-b387-4b15-a456-85ebb2ea1304\scratchpad\buildcheck\BahamasWebsite.staticwebassets.endpoints.json
+C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\50ff1915-b387-4b15-a456-85ebb2ea1304\scratchpad\buildcheck\BahamasWebsite.exe
+C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\50ff1915-b387-4b15-a456-85ebb2ea1304\scratchpad\buildcheck\BahamasWebsite.deps.json
+C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\50ff1915-b387-4b15-a456-85ebb2ea1304\scratchpad\buildcheck\BahamasWebsite.runtimeconfig.json
+C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\50ff1915-b387-4b15-a456-85ebb2ea1304\scratchpad\buildcheck\BahamasWebsite.dll
+C:\Users\Terrance\AppData\Local\Temp\claude\274674a7341ff9bc\50ff1915-b387-4b15-a456-85ebb2ea1304\scratchpad\buildcheck\BahamasWebsite.pdb
+C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\compressed\uvwtj44na9-{0}-nu9rlbrqr6-nu9rlbrqr6.gz
+C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\compressed\r1smxv8mca-{0}-mly40olwro-mly40olwro.gz
+C:\Users\Terrance\Documents\.Assignments\.NET CSharp\BahamasWebsite\obj\Debug\net10.0\compressed\0mrpeuq7m6-{0}-mly40olwro-mly40olwro.gz

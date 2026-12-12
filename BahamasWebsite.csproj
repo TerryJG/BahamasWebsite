@@ -5,6 +5,8 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
+    <!-- Published files must not be included as source files on subsequent builds. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);output/**</DefaultItemExcludes>
   </PropertyGroup>
 
 </Project>
